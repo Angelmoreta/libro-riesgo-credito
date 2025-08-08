@@ -1,0 +1,205 @@
+site_name: 'Experiencia en Riesgo de Crédito'
+site_description: >
+  Experiencias prácticas en gestión de riesgo crediticio.
+  Una guía completa basada en casos reales para profesionales
+  del sector financiero.
+site_author: Angel Moreta
+site_url: https://angelmoreta.github.io/libro-riesgo-credito/
+
+# Repository
+repo_name: Angelmoreta/libro-riesgo-credito
+repo_url: https://github.com/Angelmoreta/libro-riesgo-credito
+edit_uri: 'edit/main/docs/'
+
+# Copyright
+copyright: 'Copyright &copy; 2025 - Experiencia en Riesgo de Crédito'
+
+# Configuration
+theme:
+  name: 'material'
+  language: 'es'
+  palette:
+    # Palette toggle for automatic mode
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Cambiar a modo claro
+    # Palette toggle for light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+    # Palette toggle for dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo automático
+  
+  features:
+    - announce.dismiss
+    - content.action.edit
+    - content.action.view
+    - content.code.annotate
+    - content.code.copy
+    - content.tabs.link
+    - content.tooltips
+    - header.autohide
+    - navigation.expand
+    - navigation.footer
+    - navigation.indexes
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.instant.progress
+    - navigation.prune
+    - navigation.sections
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.tracking
+    - search.highlight
+    - search.share
+    - search.suggest
+    - toc.follow
+    - toc.integrate
+  
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil
+    view: material/eye
+  
+  font:
+    text: 'Roboto'
+    code: 'Roboto Mono'
+
+# Plugins
+plugins:
+  - search:
+      lang: es
+  # - git-revision-date-localized:
+  #     enable_creation_date: true
+  #     type: date
+  #     locale: es
+  - mermaid2:
+      arguments:
+        theme: 'base'
+        themeVariables:
+          primaryColor: '#1976d2'
+          primaryTextColor: '#ffffff'
+
+# Extensions
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+      title: 'Contenido'
+  - tables
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.magiclink:
+      normalize_issue_symbols: true
+      repo_url_shorthand: true
+      user: squidfunk
+      repo: mkdocs-material
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.snippets:
+      auto_append:
+        - includes/mkdocs.md
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+      combine_header_slug: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+# Extra CSS and JavaScript
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://polyfill.io/v3/polyfill.min.js?features=es6
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+# Extra
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/tu-usuario
+    - icon: fontawesome/brands/linkedin
+      link: https://linkedin.com/in/tu-perfil
+  
+  analytics:
+    provider: google
+    property: G-XXXXXXXXXX  # Reemplazar con tu Google Analytics ID
+  
+  version:
+    provider: mike
+    default: latest
+
+# Navigation
+nav:
+  - 'Inicio': 'index.md'
+  - 'Sobre el Autor': 'about.md'
+  - 'Fundamentos':
+    - 'fundamentos/index.md'
+    - 'Introducción al Riesgo de Crédito': 'fundamentos/introduccion.md'
+    - 'Marco Regulatorio': 'fundamentos/marco-regulatorio.md'
+    - 'Tipos de Riesgo': 'fundamentos/tipos-riesgo.md'
+  - 'Modelos y Metodologías':
+    - 'modelos/index.md'
+    - 'Modelos de Scoring': 'modelos/scoring.md'
+    - 'Modelos de Rating': 'modelos/rating.md'
+    - 'Validación de Modelos': 'modelos/validacion.md'
+  - 'Gestión de Carteras':
+    - 'carteras/index.md'
+    - 'Análisis de Cartera': 'carteras/analisis.md'
+    - 'Monitoreo y Control': 'carteras/monitoreo.md'
+    - 'Provisiones': 'carteras/provisiones.md'
+  - 'Casos Prácticos':
+    - 'casos/index.md'
+    - 'Caso 1: Retail Banking': 'casos/retail.md'
+    - 'Caso 2: Corporate Banking': 'casos/corporate.md'
+    - 'Caso 3: Crisis y Recuperación': 'casos/crisis.md'
+  - 'Herramientas y Tecnología':
+    - 'herramientas/index.md'
+    - 'Python para Riesgo': 'herramientas/python.md'
+    - 'R para Análisis': 'herramientas/r.md'
+    - 'SQL y Bases de Datos': 'herramientas/sql.md'
+  - 'Recursos':
+    - 'recursos/index.md'
+    - 'Bibliografía': 'recursos/bibliografia.md'
+    - 'Enlaces Útiles': 'recursos/enlaces.md'
+    - 'Glosario': 'recursos/glosario.md'
