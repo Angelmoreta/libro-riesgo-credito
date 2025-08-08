@@ -5,19 +5,19 @@
 
 ## 📋 Contenido de esta Sección
 
-En esta sección encontrarás:
+En esta sección encontrarás los conceptos fundamentales del riesgo de crédito:
 
-### 1. [Introducción al Riesgo de Crédito](introduccion.md)
+### 1. Introducción al Riesgo de Crédito
 - Definición y conceptos básicos
 - Tipos de pérdidas crediticias
 - Factores de riesgo principales
 
-### 2. [Marco Regulatorio](marco-regulatorio.md)
+### 2. Marco Regulatorio
 - Basel II/III
 - IFRS 9
 - Regulaciones locales
 
-### 3. [Tipos de Riesgo](tipos-riesgo.md)
+### 3. Tipos de Riesgo
 - Riesgo de contraparte
 - Riesgo de concentración
 - Riesgo país

@@ -44,7 +44,7 @@ graph TD
 
 ## 🚀 Comenzar
 
-Puedes navegar por el libro usando el menú lateral o comenzar con los [**Fundamentos**](fundamentos/index.md) para una introducción completa.
+Puedes navegar por el libro usando el menú lateral o comenzar con los **Fundamentos** para una introducción completa.
 
 ### Navegación Rápida
 
@@ -52,25 +52,25 @@ Puedes navegar por el libro usando el menú lateral o comenzar con los [**Fundam
     
     Si eres nuevo en riesgo de crédito, te recomendamos empezar por:
     
-    1. [Introducción al Riesgo de Crédito](fundamentos/introduccion.md)
-    2. [Marco Regulatorio](fundamentos/marco-regulatorio.md)
-    3. [Tipos de Riesgo](fundamentos/tipos-riesgo.md)
+    1. **Fundamentos del Riesgo de Crédito** - Ya disponible en la navegación
+    
+    *Nota: Próximamente más contenido en desarrollo...*
 
 === "Profesionales"
     
-    Si ya tienes experiencia, puedes ir directamente a:
+    Si ya tienes experiencia, puedes explorar:
     
-    1. [Modelos de Scoring](modelos/scoring.md)
-    2. [Casos Prácticos](casos/index.md)
-    3. [Herramientas y Tecnología](herramientas/index.md)
+    1. **Fundamentos del Riesgo de Crédito** - Revisa conceptos clave
+    
+    *Secciones adicionales en desarrollo...*
 
 === "Implementadores"
     
     Si buscas implementar soluciones:
     
-    1. [Python para Riesgo](herramientas/python.md)
-    2. [Validación de Modelos](modelos/validacion.md)
-    3. [Monitoreo y Control](carteras/monitoreo.md)
+    1. **Fundamentos del Riesgo de Crédito** - Base esencial
+    
+    *Herramientas y casos prácticos próximamente...*
 
 ## 💡 Características
 
